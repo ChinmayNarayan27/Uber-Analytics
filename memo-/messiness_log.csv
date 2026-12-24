@@ -1,0 +1,12 @@
+table,column,defect,injected_count
+bookings,date,alternate date format,2250
+bookings,booking_status,case and whitespace,4500
+bookings,customer_id,whitespace,900
+ride_details,payment_method,case and whitespace,1800
+ride_details,driver_ratings,out-of-range rating,600
+ride_details,ride_distance,negative distance,450
+ride_details,customer_rating,missing rating,600
+ride_exceptions,reason_for_cancelling_by_customer,whitespace,300
+bookings,all,exact duplicate rows,2250
+ride_details,all,exact duplicate rows,900
+ride_exceptions,all,exact duplicate rows,450

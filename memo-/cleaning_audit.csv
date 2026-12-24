@@ -1,0 +1,10 @@
+table,action,count
+bookings,exact duplicates removed,2250
+customers,exact duplicates removed,0
+locations,exact duplicates removed,0
+ride_details,exact duplicates removed,900
+ride_details,driver_ratings invalid values set to null,600
+ride_details,customer_rating invalid values set to null,0
+ride_details,ride_distance invalid values set to null,450
+ride_exceptions,exact duplicates removed,450
+vehicles,exact duplicates removed,0

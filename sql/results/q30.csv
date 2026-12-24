@@ -1,0 +1,11 @@
+payment_method,booking_status,bookings
+Cash,Completed,69474
+Cash,Incomplete,6945
+Credit Card,Completed,27842
+Credit Card,Incomplete,2592
+Debit Card,Completed,22543
+Debit Card,Incomplete,2130
+UPI,Completed,125498
+UPI,Incomplete,12129
+Uber Wallet,Completed,33665
+Uber Wallet,Incomplete,3130

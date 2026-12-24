@@ -1,0 +1,8 @@
+vehicle_type,avg_customer_rating,avg_driver_rating,customer_rating_count,driver_rating_count
+Auto,4.4,4.23,69375,69357
+Bike,4.41,4.23,42102,42104
+Go Mini,4.41,4.23,55460,55455
+Go Sedan,4.41,4.24,49632,49657
+Premier Sedan,4.4,4.23,33890,33893
+Uber XL,4.41,4.23,8252,8250
+eBike,4.4,4.23,19711,19706
